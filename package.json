@@ -1,0 +1,15 @@
+{
+  "name": "svelte-eslint-parser-derived-in-snippet-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint repro.svelte"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8",
+    "eslint": "^10",
+    "svelte": "5.56.0",
+    "svelte-eslint-parser": "1.7.0",
+    "typescript": "^5"
+  }
+}
